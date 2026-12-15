@@ -341,7 +341,7 @@ function leadershipProject(id){
 function leadershipTemplateEditor(){
   const heading=leadershipL('Ready-made templates|Modelos prontos|Plantillas listas|Modèles prêts à l’emploi|Готовые шаблоны');
   const help=leadershipL('Create a new editable project with tailored offices, fields and colors. Your current project is preserved. Empty fields stay out of the exported box.|Crie um novo projeto editável com cargos, campos e cores próprios. Seu projeto atual será preservado. Campos vazios não aparecem na exportação.|Crea un proyecto editable con cargos, campos y colores específicos. Se conserva tu proyecto actual. Los campos vacíos no se exportan.|Créez un projet modifiable avec fonctions, champs et couleurs adaptés. Le projet actuel est conservé. Les champs vides sont masqués à l’export.|Создайте редактируемый проект с подходящими должностями, полями и цветами. Текущий проект сохраняется. Пустые поля не экспортируются.');
-  return el('div',{},title(heading),el('p',{class:'muted'},help),el('div',{class:'rolegrid'},leadershipTemplates.map(r=>btn(leadershipL(r[1]),()=>openProject(leadershipProject(r[0])),'rolebtn'))));
+  return el('div',{},title(heading),el('p',{class:'muted'},help),el('div',{class:'rolegrid'},leadershipTemplates.map(r=>btn(leadershipL(r[1]),()=>openProject(leadershipProject(r[0])),'rolebtn'))),religiousTemplatePanel());
 }
 
 /* Fictional worldbuilding showcase. All people, institutions and historical events
