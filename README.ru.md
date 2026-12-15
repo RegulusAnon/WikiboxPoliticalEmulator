@@ -4,6 +4,13 @@
 
 **Powered by Patheon Team**
 
+## Онлайн-редактор
+
+**[Открыть онлайн-редактор](https://regulusanon.github.io/WikiboxPoliticalEmulator/ru/)**
+
+[English](https://regulusanon.github.io/WikiboxPoliticalEmulator/en/) · [Português](https://regulusanon.github.io/WikiboxPoliticalEmulator/pt/) · [Español](https://regulusanon.github.io/WikiboxPoliticalEmulator/es/) · [Français](https://regulusanon.github.io/WikiboxPoliticalEmulator/fr/) · [Русский](https://regulusanon.github.io/WikiboxPoliticalEmulator/ru/)
+
+
 ## О проекте
 Локальный статический редактор политических, монархических, дипломатических и биографических карточек и энциклопедических статей. Для реальных и вымышленных персон; политически нейтрален. Не связан с Wikimedia.
 

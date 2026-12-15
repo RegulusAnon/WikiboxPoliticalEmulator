@@ -4,6 +4,13 @@
 
 **Powered by Patheon Team**
 
+## Éditeur en ligne
+
+**[Ouvrir l’éditeur en ligne](https://regulusanon.github.io/WikiboxPoliticalEmulator/fr/)**
+
+[English](https://regulusanon.github.io/WikiboxPoliticalEmulator/en/) · [Português](https://regulusanon.github.io/WikiboxPoliticalEmulator/pt/) · [Español](https://regulusanon.github.io/WikiboxPoliticalEmulator/es/) · [Français](https://regulusanon.github.io/WikiboxPoliticalEmulator/fr/) · [Русский](https://regulusanon.github.io/WikiboxPoliticalEmulator/ru/)
+
+
 ## Présentation
 Éditeur statique et local de fiches politiques, royales, diplomatiques et biographiques et d’articles encyclopédiques. Personnages réels ou fictifs; neutralité politique. Sans affiliation à Wikimedia.
 
