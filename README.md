@@ -15,9 +15,6 @@ A local-first static editor for political, royal, diplomatic and biographical in
 5. Add an image by local upload, URL, paste or drop in the image editor. Add captions and license information, set dimensions and choose contain/cover. The image library allows reuse. SVG uploads are rasterized in an isolated browser image context; animated files are static in raster exports. Images supplied by URL may require permission for export.
 6. Export JSON as an editable backup, or HTML, generic Wikitext, Markdown, TXT, PNG, JPEG, WEBP, SVG or print to PDF. Image exports use 1×, 2×, 4× or 8× resolution. PNG can have a transparent background. Save all projects with JSON Backup. Import project or backup JSON; invalid schema is rejected. Use Ctrl/⌘+Z, Shift+Z and S for undo, redo and save.
 
-## GitHub Pages
-Create a repository, upload the **contents** of this folder (including `.nojekyll`) to the main branch, then open Settings → Pages → Deploy from a branch → `main` / `(root)` → Save. Open the published URL and select a language. To update, replace files in the same branch; export JSON before updating. Relative paths support repository subdirectories. No secrets or server setup.
-
 ## Templates and files
 The catalog contains 256 role names across 11 categories: heads of state, royalty, heads of government, executive, legislative, regional, party, diplomatic, activism, judiciary and political-military/religious authorities. There are also specialized field catalogs and 20 fictional demos, available from Examples and as JSON in `examples/`. `assets/js/catalog.js` and `templates/catalog.json` hold catalogs; `locales.js` holds translations; `model.js` stores/validates projects; `render.js` builds previews and exports; `app.js` implements editing. `assets/css/app.css` defines the interface. To contribute, edit the source, test all relevant language routes and submit a pull request. Keep changes dependency-free and preserve schema compatibility.
 
